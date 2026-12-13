@@ -1,0 +1,21 @@
+id,text,sentiment,topics,sarcasm,pred_sentiment,pred_topics,pred_sarcasm,confidence,engine,sentiment_ok,topics_ok
+H1,"Sifarişim 5 gündür yoldadır, heç bir məlumat verən yoxdur.",negative,delivery;service,False,neutral,,False,0.55,rule,False,False
+H2,Məhsul gözlədiyimdən də yaxşı çıxdı!,positive,quality,False,positive,quality,False,0.74,rule,True,True
+H3,"Qiyməti biraz yüksəkdir, amma keyfiyyətinə söz yoxdur.",neutral,price;quality,False,neutral,price;quality,False,0.55,rule,True,True
+H4,"Kuryerə təşəkkür edirəm, yağışda belə vaxtında gətirdi.",positive,delivery,False,positive,delivery,False,0.83,rule,True,True
+H5,Ekran bir ay sonra işləməyi dayandırdı.,negative,quality,False,neutral,,False,0.55,rule,False,False
+H6,"Zəng mərkəzi ilə danışmaq mümkün deyil, saatlarla gözlədim.",negative,service,False,negative,service,False,0.62,rule,True,True
+H7,Bu qiymətə bundan yaxşısını tapmaq olmaz.,positive,price,False,positive,price,False,0.74,rule,True,True
+H8,"Cox pis xidmet, bir daha sifaris vermerem.",negative,service,False,negative,service,False,0.8,rule,True,True
+H9,"Sifarişi aldım, ölçüsü uyğundur.",positive,quality,False,neutral,quality,False,0.55,rule,False,True
+H10,"Wow, what amazing service, only waited 2 weeks for a reply.",negative,service,True,positive,service,False,0.77,rule,False,True
+H11,"Bağlamanın üstü cırılmışdı, məhsulun bir hissəsi yox idi.",negative,delivery;quality,False,neutral,delivery,False,0.55,rule,False,False
+H12,"Endirim dedilər, amma kassada tam qiymət çıxdı.",negative,price,False,neutral,price,False,0.55,rule,False,True
+H13,"Normal məhsuldur, xüsusi bir şey yoxdur.",neutral,quality,False,neutral,,False,0.55,rule,True,False
+H14,Mağazanın müştəriyə münasibəti çox xoşuma gəldi.,positive,service,False,positive,service,False,0.85,rule,True,True
+H15,"Super sürətli çatdırılma, sağ olun!",positive,delivery,False,positive,delivery,False,0.89,rule,True,True
+H16,"Təbii ki, yenə də gecikdiniz, adət etmişik artıq.",negative,delivery,True,negative,delivery,False,0.74,rule,True,True
+H17,"Pulsuz çatdırılma yazmışdınız, amma 5 manat aldılar.",negative,price;delivery,False,positive,price;delivery,False,0.66,rule,False,True
+H18,Keyfiyyət orta səviyyədədir.,neutral,quality,False,neutral,quality,False,0.55,rule,True,True
+H19,"Ən yaxşı onlayn mağazadır, hər zaman buradan alıram.",positive,,False,positive,,False,0.74,rule,True,True
+H20,"Telefon gəldi, qutusu açılmışdı və cızıqlar var idi.",negative,delivery;quality,False,neutral,delivery,False,0.55,rule,False,False

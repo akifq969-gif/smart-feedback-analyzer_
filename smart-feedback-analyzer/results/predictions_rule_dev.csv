@@ -1,0 +1,33 @@
+id,text,sentiment,topics,sarcasm,pred_sentiment,pred_topics,pred_sarcasm,confidence,engine,sentiment_ok,topics_ok
+1,"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",neutral,delivery;quality,False,neutral,delivery;quality,False,0.68,rule,True,True
+2,"Əla, sifarişim cəmi 3 həftəyə gəldi.",negative,delivery,True,negative,delivery,True,0.65,rule,True,True
+3,"Məhsul çox keyfiyyətlidir, hər kəsə tövsiyə edirəm!",positive,quality,False,positive,quality,False,0.87,rule,True,True
+4,"Qiymət çox bahadır, bu pula dəyməz.",negative,price,False,negative,price,False,0.87,rule,True,True
+5,"Kuryer vaxtında gəldi, çox nəzakətli idi.",positive,delivery;service,False,positive,delivery;service,False,0.87,rule,True,True
+6,"Operator suallarıma cavab vermədi, çox kobud davrandı.",negative,service,False,negative,service,False,0.89,rule,True,True
+7,Telefon iki gündən sonra xarab oldu.,negative,quality,False,negative,quality,False,0.77,rule,True,True
+8,Sifariş dünən çatdı.,neutral,delivery,False,neutral,delivery,False,0.55,rule,True,True
+9,Qiymətinə görə normaldır.,neutral,price,False,neutral,price,False,0.55,rule,True,True
+10,"Endirimlə aldım, çox sərfəli oldu.",positive,price,False,positive,price,False,0.8,rule,True,True
+11,"Keyfiyyət yaxşı deyil, material çox zəifdir.",negative,quality,False,negative,quality,False,0.87,rule,True,True
+12,"Super, ikinci dəfədir ki, sınıq məhsul göndərirsiniz.",negative,quality,True,negative,quality,True,0.65,rule,True,True
+13,"Xidmət əla idi, amma qiymətlər bir az bahadır.",neutral,service;price,False,neutral,service;price,False,0.6,rule,True,True
+14,"Catdirilma suretli idi, mehsul da ela.",positive,delivery;quality,False,positive,delivery;quality,False,0.84,rule,True,True
+15,"Bəyənmədim, rəngi şəkildəki kimi deyil.",negative,quality,False,negative,quality,False,0.82,rule,True,True
+16,"Müştəri xidməti problemi 10 dəqiqəyə həll etdi, təşəkkürlər!",positive,service,False,positive,service,False,0.69,rule,True,True
+17,"Bağlama əzik gəldi, içindəki məhsul isə salamatdır.",neutral,delivery;quality,False,neutral,delivery;quality,False,0.69,rule,True,True
+18,"Pulumu hələ də geri qaytarmırlar, artıq bir aydır gözləyirəm.",negative,service,False,negative,service,False,0.9,rule,True,True
+19,"Great quality, fast shipping, will buy again.",positive,quality;delivery,False,positive,quality;delivery,False,0.88,rule,True,True
+20,The courier was rude and the package arrived late.,negative,delivery;service,False,negative,delivery;service,False,0.86,rule,True,True
+21,"Nə yaxşı ki, ölçü cədvəli ilə heç bir ölçü uyğun gəlmir.",negative,quality,True,negative,quality,True,0.65,rule,True,True
+22,Hər şey qaydasındadır.,positive,,False,positive,,False,0.68,rule,True,True
+23,"Sifarişi ötən həftə vermişdim, sabah gələcək deyirlər.",neutral,delivery,False,neutral,delivery,False,0.55,rule,True,True
+24,"Ucuzdur, amma keyfiyyəti də ucuzdur, bir həftəyə dağıldı.",negative,price;quality,False,negative,price;quality,False,0.74,rule,True,True
+25,"Satıcı çox mehriban idi, hər sualıma səbirlə cavab verdi.",positive,service,False,positive,service,False,0.85,rule,True,True
+26,"Möhtəşəm xidmət! Zəng etdim, heç kim telefonu açmadı.",negative,service,True,negative,service,True,0.65,rule,True,True
+27,"Qiymət də, keyfiyyət də, çatdırılma da əladır.",positive,price;quality;delivery,False,positive,price;quality;delivery,False,0.74,rule,True,True
+28,"Orijinal deyil, saxta məhsul göndəriblər.",negative,quality,False,negative,quality,False,0.83,rule,True,True
+29,"Çatdırılma pulsuz idi, bu çox xoşuma gəldi.",positive,delivery;price,False,positive,delivery;price,False,0.84,rule,True,True
+30,"Məhsul gəldi, hələ istifadə etməmişəm.",neutral,delivery,False,neutral,delivery,False,0.55,rule,True,True
+31,"Təşəkkürlər, ad günü hədiyyəm ad günündən 2 həftə sonra gəldi.",negative,delivery,True,negative,delivery,True,0.65,rule,True,True
+32,"Цена нормальная, доставка быстрая.",positive,price;delivery,False,positive,price;delivery,False,0.72,rule,True,True

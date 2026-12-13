@@ -1,0 +1,33 @@
+id,text,sentiment,topics,sarcasm,note
+1,"Çatdırılma çox gecikdi, amma məhsul keyfiyyətlidir.",neutral,delivery;quality,0,task example (mixed)
+2,"Əla, sifarişim cəmi 3 həftəyə gəldi.",negative,delivery,1,task sarcasm example
+3,"Məhsul çox keyfiyyətlidir, hər kəsə tövsiyə edirəm!",positive,quality,0,
+4,"Qiymət çox bahadır, bu pula dəyməz.",negative,price,0,
+5,"Kuryer vaxtında gəldi, çox nəzakətli idi.",positive,delivery;service,0,
+6,"Operator suallarıma cavab vermədi, çox kobud davrandı.",negative,service,0,verb negation
+7,"Telefon iki gündən sonra xarab oldu.",negative,quality,0,
+8,"Sifariş dünən çatdı.",neutral,delivery,0,factual
+9,"Qiymətinə görə normaldır.",neutral,price,0,
+10,"Endirimlə aldım, çox sərfəli oldu.",positive,price,0,
+11,"Keyfiyyət yaxşı deyil, material çox zəifdir.",negative,quality,0,negation 'deyil'
+12,"Super, ikinci dəfədir ki, sınıq məhsul göndərirsiniz.",negative,quality,1,sarcasm
+13,"Xidmət əla idi, amma qiymətlər bir az bahadır.",neutral,service;price,0,mixed
+14,"Catdirilma suretli idi, mehsul da ela.",positive,delivery;quality,0,no diacritics
+15,"Bəyənmədim, rəngi şəkildəki kimi deyil.",negative,quality,0,suffix negation
+16,"Müştəri xidməti problemi 10 dəqiqəyə həll etdi, təşəkkürlər!",positive,service,0,
+17,"Bağlama əzik gəldi, içindəki məhsul isə salamatdır.",neutral,delivery;quality,0,mixed
+18,"Pulumu hələ də geri qaytarmırlar, artıq bir aydır gözləyirəm.",negative,service,0,refund = service
+19,"Great quality, fast shipping, will buy again.",positive,quality;delivery,0,english
+20,"The courier was rude and the package arrived late.",negative,delivery;service,0,english
+21,"Nə yaxşı ki, ölçü cədvəli ilə heç bir ölçü uyğun gəlmir.",negative,quality,1,sarcasm
+22,"Hər şey qaydasındadır.",positive,,0,no topic
+23,"Sifarişi ötən həftə vermişdim, sabah gələcək deyirlər.",neutral,delivery,0,factual
+24,"Ucuzdur, amma keyfiyyəti də ucuzdur, bir həftəyə dağıldı.",negative,price;quality,0,'cheap quality'
+25,"Satıcı çox mehriban idi, hər sualıma səbirlə cavab verdi.",positive,service,0,
+26,"Möhtəşəm xidmət! Zəng etdim, heç kim telefonu açmadı.",negative,service,1,sarcasm
+27,"Qiymət də, keyfiyyət də, çatdırılma da əladır.",positive,price;quality;delivery,0,all topics
+28,"Orijinal deyil, saxta məhsul göndəriblər.",negative,quality,0,
+29,"Çatdırılma pulsuz idi, bu çox xoşuma gəldi.",positive,delivery;price,0,
+30,"Məhsul gəldi, hələ istifadə etməmişəm.",neutral,delivery,0,factual
+31,"Təşəkkürlər, ad günü hədiyyəm ad günündən 2 həftə sonra gəldi.",negative,delivery,1,sarcasm
+32,"Цена нормальная, доставка быстрая.",positive,price;delivery,0,russian

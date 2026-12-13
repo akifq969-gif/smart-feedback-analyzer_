@@ -1,0 +1,21 @@
+id,text,sentiment,topics,sarcasm,note
+H1,"Sifarişim 5 gündür yoldadır, heç bir məlumat verən yoxdur.",negative,delivery;service,0,
+H2,"Məhsul gözlədiyimdən də yaxşı çıxdı!",positive,quality,0,
+H3,"Qiyməti biraz yüksəkdir, amma keyfiyyətinə söz yoxdur.",neutral,price;quality,0,idiom 'söz yoxdur'
+H4,"Kuryerə təşəkkür edirəm, yağışda belə vaxtında gətirdi.",positive,delivery,0,
+H5,"Ekran bir ay sonra işləməyi dayandırdı.",negative,quality,0,
+H6,"Zəng mərkəzi ilə danışmaq mümkün deyil, saatlarla gözlədim.",negative,service,0,
+H7,"Bu qiymətə bundan yaxşısını tapmaq olmaz.",positive,price,0,
+H8,"Cox pis xidmet, bir daha sifaris vermerem.",negative,service,0,no diacritics
+H9,"Sifarişi aldım, ölçüsü uyğundur.",positive,quality,0,
+H10,"Wow, what amazing service, only waited 2 weeks for a reply.",negative,service,1,english sarcasm
+H11,"Bağlamanın üstü cırılmışdı, məhsulun bir hissəsi yox idi.",negative,delivery;quality,0,
+H12,"Endirim dedilər, amma kassada tam qiymət çıxdı.",negative,price,0,implicit complaint
+H13,"Normal məhsuldur, xüsusi bir şey yoxdur.",neutral,quality,0,
+H14,"Mağazanın müştəriyə münasibəti çox xoşuma gəldi.",positive,service,0,
+H15,"Super sürətli çatdırılma, sağ olun!",positive,delivery,0,
+H16,"Təbii ki, yenə də gecikdiniz, adət etmişik artıq.",negative,delivery,1,irony without praise word
+H17,"Pulsuz çatdırılma yazmışdınız, amma 5 manat aldılar.",negative,price;delivery,0,implicit complaint
+H18,"Keyfiyyət orta səviyyədədir.",neutral,quality,0,
+H19,"Ən yaxşı onlayn mağazadır, hər zaman buradan alıram.",positive,,0,
+H20,"Telefon gəldi, qutusu açılmışdı və cızıqlar var idi.",negative,delivery;quality,0,
